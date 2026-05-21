@@ -1,0 +1,12 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: user-service
+  datasource:
+    url: jdbc:postgresql://localhost:5433/postgres
+    username: appuser
+    password: apppassword
+  config:
+    import: optional:configserver:http://config-server:8888
